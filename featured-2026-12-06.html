@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>256 bit 已不安全：AI 把密码学的 Y2Q 时刻提前到了 2027 | suduai.top</title>
+  <meta name="description" content="12 月 5 日 Anthropic 与 OpenAI 联合声明：测试未发布模型时，双方各自独立发现了保护互联网的部分密码学弱点。NSA 于 12 月 2 日要求国家安全系统立即迁移后量子密码，Chollet 称 256 bit 及以下应视为不安全，Meta 用 AI 把 AEGIS-128L 的分析推进到 4 轮。">
+  <link rel="stylesheet" href="css/style.css">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="favicon.png">
+<!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-Z33SFE6V0H"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-Z33SFE6V0H');
+</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8469472392292447" crossorigin="anonymous"></script>
+<style>
+.content-page { max-width: 800px; margin: 0 auto; padding: 2rem 1rem; }
+.key-number { color: #2563eb; font-weight: 700; font-size: 1.1em; }
+blockquote { border-left: 4px solid #2563eb; margin: 1.5rem 0; padding: 0.8rem 1.2rem; background: #f8fafc; border-radius: 0 8px 8px 0; font-style: italic; color: #374151; }
+blockquote footer { margin-top: 0.5rem; font-size: 0.85rem; color: #6b7280; font-style: normal; }
+.featured-hero { margin-bottom: 2rem; }
+.featured-hero img { width: 100%; max-width: 680px; max-height: 420px; object-fit: contain; border-radius: 12px; display: block; margin: 0 auto; background: #fff; }
+.featured-meta { color: #6b7280; font-size: 0.9rem; margin: 1rem 0; display: flex; gap: 1.5rem; flex-wrap: wrap; }
+.article-body h2 { font-size: 1.4rem; margin: 2rem 0 1rem; color: #111827; border-left: 4px solid #2563eb; padding-left: 0.8rem; }
+.article-body h3 { font-size: 1.15rem; margin: 1.5rem 0 0.8rem; color: #1f2937; }
+.article-body p { line-height: 1.8; margin-bottom: 1rem; color: #374151; }
+.article-body ul { margin: 1rem 0; padding-left: 1.5rem; }
+.article-body li { margin-bottom: 0.5rem; line-height: 1.7; color: #374151; }
+.inline-img { margin: 1.5rem 0; text-align: center; }
+.inline-img img { max-width: 100%; border-radius: 10px; box-shadow: 0 2px 12px rgba(0,0,0,0.1); }
+.inline-img .caption { font-size: 0.82rem; color: #9ca3af; margin-top: 0.4rem; }
+.bottom-cta { margin: 3rem 0 1rem; text-align: center; }
+.bottom-cta .affiliate-btn { display: inline-block; padding: 0.8rem 2rem; }
+.source-link { color: #6b7280; font-size: 0.85rem; margin-top: 1rem; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <a href="/" class="logo">AI<span>快报</span></a>
+    <nav>
+      <a href="/">首页</a>
+      <a href="chatgpt-vs-claude.html">ChatGPT vs Claude</a>
+      <a href="best-ai-writing-tools.html">写作</a>
+      <a href="best-ai-image-tools.html">图像</a>
+      <a href="best-ai-coding-tools.html">编程</a>
+      <a href="best-ai-video-tools.html">视频</a>
+      <a href="best-ai-voice-tools.html">语音</a>
+      <a href="daily.html">每日快报</a>
+      <a href="about.html">关于</a>
+    </nav>
+  </div>
+</header>
+
+<div class="container content-page">
+
+  <h1>256 bit 已不安全：AI 把密码学的 Y2Q 时刻提前到了 2027</h1>
+  <div class="featured-meta">
+    <span>📅 2026-12-06</span><span>📖 12 分钟</span><span>安全 / 前沿模型</span>
+  </div>
+
+  <div class="featured-hero">
+    <img src="images/featured-2026-12-06-1.jpg" alt="Meta 工程博客《AI-Assisted Cryptanalysis of AEGIS-128L》官方题图：用 AI 在两个方向上超越已发表的密码分析结果（来源：Meta Engineering Blog）">
+  </div>
+
+  <div class="article-body">
+
+    <p>12 月 5 日，Anthropic 与 OpenAI 罕见地联名发了一份声明，全文不到 <span class="key-number">500</span> 词，却足够让安全行业连夜开会：两家在测试<strong>尚未发布</strong>的模型时，各自独立发现了「保护互联网的部分密码学」中的弱点。同一天，François Chollet 转发并补上判断：ECC 已被削弱，<span class="key-number">256 bit</span> 及以下的强度按现在的算力应当视为不安全。再往前三天，NSA 已经向国家安全系统的所有者和供应商发出指令——立即加速迁移到后量子密码。三件事拼在一起，指向的是一句很朴素的话：<b>AI 没有攻破密码学，但它把「我们还有几年」这个数字改小了。</b></p>
+
+    <h2>一、背景：Y2Q 原本是个远期词</h2>
+
+    <p>Y2Q，Years to Quantum，指的是「距离量子计算机能破解现行公钥密码还有几年」。过去这个数字被普遍放在 <span class="key-number">2030</span> 年代之后：RSA 和 ECC 建立在整数分解与离散对数的难度上，Shor 算法能破，但要一台规模足够大的容错量子机。也正因如此，NIST 的后量子标准直到 2024 年 8 月才正式定稿——ML-KEM（FIPS 203）、ML-DSA（FIPS 204）、SLH-DSA（FIPS 205）三套，全部基于格、编码等与量子算法不共享弱点的数学结构。</p>
+
+    <p>标准定完不等于迁移完。一套密码体系换掉要动协议、固件、证书链、硬件安全模块和几十年的历史系统，业界公认的周期是 <span class="key-number">5 到 10</span> 年，所以各国的计划普遍把这轮迁移排在 2030 到 2035 年之间。2027 年算激进，2027 年上半年完成关键系统，属于「把日程表揉碎了重排」。这就是本周真正被打乱的东西：不是某个算法被攻破，而是所有人都得改日历。</p>
+
+    <h2>二、声明本身：三个限定词比结论更重要</h2>
+
+    <p>联合声明里有一句话写得极克制，值得逐字读：弱点在底层数学里，而且一直存在；这些发现不影响 NIST 的后量子标准；它们对公众没有即时威胁。翻译成工程语言就是——不是新算法被攻破，而是原本写在文档里的安全边际，比实际厚度薄。这也解释了为什么两家的反应是「上报 + 配合披露」，而不是「发论文」：他们把材料交给美国政府，并与其密切协商什么该披露、什么时候披露，同时收紧了对自家最强模型的访问，不公布方法与确切的发现时间线。</p>
+
+    <p>同一份声明里还塞了一句更实际的承诺：两家把自身系统的迁移计划从「数年后」提前到 <span class="key-number">2027 年上半年</span>，关键系统更早完成。一家公司改内部排期没什么，两家头部实验室同时把密码迁移提成当年 OKR，等于承认这件事的紧迫性已经不由学术界的时间表决定了。</p>
+
+    <h2>三、比声明更硬的材料：Meta 用 AI 把 AEGIS-128L 的分析推深了两轮</h2>
+
+    <p>同一天，Meta 工程博客放出了这场风波里唯一有完整方法细节的一手材料。他们把 AEGIS-128L 当靶子——这是 AES 轮函数构建的高速认证加密，CAESAR 竞赛胜出者，也是 RFC 标准，属于「被反复研究过、理论上很稳」的那类 cipher。AI 在两个方向上超过了已发表的最好结果：</p>
+
+    <ul>
+      <li><b>观测输出上的区分器从 <span class="key-number">2</span> 轮推进到 <span class="key-number">4</span> 轮</b>（全 cipher 是 10 轮），数据需求从 <span class="key-number">2¹²⁸</span> 降到 <span class="key-number">2¹⁶</span>——也就是 65,536 次加密。2¹²⁸ 这个量级等于「这个 cipher 一辈子会用到的全部 nonce」。</li>
+      <li><b>内部状态的六轮结果，用少 <span class="key-number">2⁹⁶</span> 倍的数据复现</b>，把一个原本要耗尽整个 nonce 空间的实验压缩到几分钟跑完。</li>
+    </ul>
+
+    <p>两个结果都来自同一个此前文献没做过的观察：<b>攻击者改变输入的「位置」，和改变「多少」一样重要</b>。字节摆成对角线和摆成横向分布，扩散效果完全不同。顺手还发现 libaegis 一个实现缺陷——内部状态用完不擦除，已带着补丁报给维护者。</p>
+
+    <div class="inline-img">
+      <img src="images/featured-2026-12-06-2.jpg" alt="AEGIS-128L 输入字节摆放对比：对角摆放（此前基线）与横向摆放（本次结果），后者让扩散均匀分布到全部 4 列（来源：Meta Engineering Blog）">
+      <div class="caption">对角摆放 vs 横向摆放：本轮的关键不是多给数据，而是换一个位置放（来源：Meta Engineering Blog，2026-12-02）</div>
+    </div>
+
+    <p>必须说清楚边界：全强度 AEGIS 没有被攻破，所有结果都打在故意减少轮数的弱化版本上，并且假设攻击者可以挑选 nonce——真实部署不会给这个权力。真正值得记下来的是这场实验的<strong>结构</strong>：先让模型对着满强度版本打一轮空对照（17 种标准攻击策略，什么都没找到，这证明它不是在编故事），再让另一个模型专门被奖励去证伪，最后三个独立环境重建结论。四条 claim 被记为已证伪；第一次复核甚至把一个真定理判死，后两次复核才纠回来。整场战役「大约几周」，产出是「博士论文一章」的量级。</p>
+
+    <blockquote>
+      「我们对 cipher 的信心，大多不来自数学证明，而来自很多高手攻了很多年都没攻破。这种经验保证受限于一个事实：能做原创对称密码分析的专家非常稀缺。」
+      <footer>—— Meta Engineering Blog《Using AI to Expand the Cryptanalytic Frontiers of AEGIS-128L》，2026-12-02</footer>
+    </blockquote>
+
+    <h2>四、各方反应：迁移已经有人动手了</h2>
+
+    <p><b>最先动的是应用层。</b>Replit CTO Luis Héctor Chávez 撰文说，平台在上个周末已经把<strong>所有已发布应用</strong>切到支持后量子加密的混合密钥交换，用户不需要做任何操作；接下来升级其余内部系统，安全扫描器会自动检测并修复用户建的应用里的弱加密。他给出的判断是：AI 实验室的发现可能把量子破解非对称加密的时间提前到 <span class="key-number">2027 至 2028</span> 年。</p>
+
+    <p><b>工具链跟上了。</b>Factory 开源了 migrate-post-quantum 技能，让 agent 盘点系统里所有用到 RSA、椭圆曲线和 Diffie-Hellman 的位置，按紧迫度排好序，直接提交修复 PR，兼容任何支持 Agent Skills 格式的智能体。这类「迁移工程」过去要外包给安全咨询公司，按人天收费。</p>
+
+    <p><b>也有必要的澄清。</b>Cloudflare CEO Matthew Prince 明确说，NSA 这次警告与 Anthropic 此前那批格密码论文无关——把两件事混在一起是最容易犯的错。而图灵奖得主 Shafi Goldwasser 在 Fortune 上的表态被两家引用：放缓合法研究，挡不住对手做出同样的发现。</p>
+
+    <h2>五、深度解读：三件事同时发生</h2>
+
+    <h3>1. 密码分析的瓶颈一直是人，这个约束正在松动</h3>
+
+    <p>Meta 那段话的份量在于，它把「安全边际」从一份静态资产，变成了一个随算力增长的变量。过去一个 cipher 的可信度来自「十年内没人攻破」，现在 AI 可以让同样的专家覆盖大得多的搜索空间——不是替代专家，是把每个专家的产出乘以系数。密码学界的评审机制本来就建立在「攻击者会一直试」之上，现在试的频率上去了。</p>
+
+    <h3>2. 迁移时钟两头被压缩</h3>
+
+    <p>以前是「量子机什么时候来」单方面决定迁移节奏。现在另一头也在推：AI 多快能找到下一处裂缝、利用门槛多低，都直接进入风险计算。发现变快、利用变便宜、迁移周期不变，三者相乘，净风险就是上升的。声明里那句「美国实验室不是唯一在做研究的实验室」，说的正是这个：防御方的时间窗，取决于全世界最快的那个攻击者。</p>
+
+    <h3>3. 真正的风险不是「今天被破」，是「今天被存下来」</h3>
+
+    <p>密码学有个残酷的常识：harvest now, decrypt later。今天截获的加密流量可以存着，等能力到位再解。对于要保存十年以上的数据——医疗记录、身份档案、源代码、外交电报——迁移的截止时间不是「破解发生的那天」，而是「数据开始有价值的那天减去保存年限」。按这个算法，2027 年不是提前，是刚好。</p>
+
+    <h2>六、一句话</h2>
+
+    <p>AI 没有攻破密码学，它只是把「还有几年」改小了；而对密码学来说，最贵的从来不是算法，是迁移的那几年。</p>
+
+    <div class="bottom-cta">
+      <a href="daily-2026-12-06.html" class="affiliate-btn">看今日完整快报 →</a>
+    </div>
+    <p class="source-link">原文：<a href="https://www.anthropic.com/news/joint-statement-cryptography" target="_blank" rel="noopener">Anthropic / OpenAI — Joint statement on recent advances in cryptography（2026-12-05）</a>；<a href="https://engineering.fb.com/2026/12/02/security/using-ai-to-expand-the-cryptanalytic-frontiers-of-aegis-128l/" target="_blank" rel="noopener">Meta Engineering — Using AI to Expand the Cryptanalytic Frontiers of AEGIS-128L</a>；<a href="https://replit.com/blog/encryption-y2k-moment" target="_blank" rel="noopener">Replit — Encryption's Y2Q moment</a></p>
+
+  </div>
+</div>
+
+<footer>
+  <div class="container">
+    <p>AI快报站 © 2026</p>
+    <p style="margin-top:2px;"><a href="privacy-policy.html">隐私政策</a></p>
+  </div>
+</footer>
+
+</body>
+</html>

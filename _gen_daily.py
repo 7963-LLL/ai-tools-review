@@ -75,7 +75,7 @@ data = json.load(open('aihot_selected.json'))
 items = data['items']
 
 # ponytail: alias unmapped API categories into existing tabs (no new tab needed)
-CAT_ALIAS = {'opinion': 'tip'}
+CAT_ALIAS = {'opinion': 'tip', None: 'industry'}
 for it in items:
     it['category'] = CAT_ALIAS.get(it.get('category'), it.get('category') or '')
     # ponytail: API v1 schema — source is {name}, url moved into links.original

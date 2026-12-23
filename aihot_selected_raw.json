@@ -1,0 +1,1 @@
+{"type":"/problems/compression-required","title":"Compression required","status":406,"detail":"AIHOT 的接口和 RSS 只发压缩后的内容：请求头加上 Accept-Encoding: gzip 或 br（curl 加 --compressed）再试。在用 AIHOT Skill 的，请到 https://aihot.news/agent 重新安装。 The API and feeds are sent compressed only: send Accept-Encoding: gzip or br (curl --compressed) and try again.","code":"compression_required"}

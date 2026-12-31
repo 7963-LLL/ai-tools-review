@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>语音榜拿了个全球第一，这次却没给权重：Qwen-Audio-4 三件套上线，阿里把开关拧向闭源 | suduai.top</title>
+  <meta name="description" content="12 月 31 日，通义实验室发布 Qwen-Audio-4 系列：Live 全双工实时语音、TTS 语音合成、ASR 语音识别三款专项模型。TTS 在 Artificial Analysis 语音合成与声音复刻两项登顶全球第一，ASR 16 个重点语种平均错误率降到 5.24%（相对降低 42.2%），Live 应答延迟 625 毫秒。但这次没有开放权重，也没有训练细节。">
+  <link rel="stylesheet" href="css/style.css">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="favicon.png">
+<!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-Z33SFE6V0H"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-Z33SFE6V0H');
+</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8469472392292447" crossorigin="anonymous"></script>
+<style>
+.content-page { max-width: 800px; margin: 0 auto; padding: 2rem 1rem; }
+.key-number { color: #2563eb; font-weight: 700; font-size: 1.1em; }
+blockquote { border-left: 4px solid #2563eb; margin: 1.5rem 0; padding: 0.8rem 1.2rem; background: #f8fafc; border-radius: 0 8px 8px 0; font-style: italic; color: #374151; }
+blockquote footer { margin-top: 0.5rem; font-size: 0.85rem; color: #6b7280; font-style: normal; }
+.featured-hero { margin-bottom: 2rem; }
+.featured-hero img { width: 100%; max-width: 680px; max-height: 620px; object-fit: contain; border-radius: 12px; display: block; margin: 0 auto; background: #fff; }
+.featured-hero .caption { font-size: 0.82rem; color: #9ca3af; margin-top: 0.5rem; text-align: center; }
+.featured-meta { color: #6b7280; font-size: 0.9rem; margin: 1rem 0; display: flex; gap: 1.5rem; flex-wrap: wrap; }
+.article-body h2 { font-size: 1.4rem; margin: 2rem 0 1rem; color: #111827; border-left: 4px solid #2563eb; padding-left: 0.8rem; }
+.article-body h3 { font-size: 1.15rem; margin: 1.5rem 0 0.8rem; color: #1f2937; }
+.article-body p { line-height: 1.8; margin-bottom: 1rem; color: #374151; }
+.article-body ul { margin: 1rem 0; padding-left: 1.5rem; }
+.article-body li { margin-bottom: 0.5rem; line-height: 1.7; color: #374151; }
+.inline-img { margin: 1.5rem 0; text-align: center; }
+.inline-img img { max-width: 100%; border-radius: 10px; box-shadow: 0 2px 12px rgba(0,0,0,0.1); }
+.inline-img .caption { font-size: 0.82rem; color: #9ca3af; margin-top: 0.4rem; }
+.bottom-cta { margin: 3rem 0 1rem; text-align: center; }
+.bottom-cta .affiliate-btn { display: inline-block; padding: 0.8rem 2rem; }
+.source-link { color: #6b7280; font-size: 0.85rem; margin-top: 1rem; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <a href="/" class="logo">AI<span>快报</span></a>
+    <nav>
+      <a href="/">首页</a>
+      <a href="chatgpt-vs-claude.html">ChatGPT vs Claude</a>
+      <a href="best-ai-writing-tools.html">写作</a>
+      <a href="best-ai-image-tools.html">图像</a>
+      <a href="best-ai-coding-tools.html">编程</a>
+      <a href="best-ai-video-tools.html">视频</a>
+      <a href="best-ai-voice-tools.html">语音</a>
+      <a href="daily.html">每日快报</a>
+      <a href="about.html">关于</a>
+    </nav>
+  </div>
+</header>
+
+<div class="content-page">
+  <h1>语音榜拿了个全球第一，这次却没给权重：Qwen-Audio-4 三件套上线，阿里把开关拧向闭源</h1>
+  <div class="featured-meta">
+    <span>📅 2026-12-31</span><span>📖 9 分钟</span><span>模型 / 语音</span>
+  </div>
+
+  <div class="featured-hero">
+    <img src="images/featured-2026-12-31-1.jpg" alt="Qwen 官方发布图：Qwen-Audio-4 正式发布，包含 ASR 语音识别、TTS 语音合成、Live 语音实时协作三条路线">
+    <div class="caption">Qwen 官方发布图：Qwen-Audio-4 分 ASR（语音识别）、TTS（语音合成）、Live（实时协作）三条技术路线。图片来源：通义实验室官方公众号</div>
+  </div>
+
+  <div class="article-body">
+
+    <p>12 月 31 日上午，通义实验室在官方公众号挂出 Qwen-Audio-4 的发布文，一次甩出三款专项模型：负责实时对话的 <b>Qwen-Audio-4-Live</b>、负责语音合成的 <b>Qwen-Audio-4-TTS</b>、负责语音识别的 <b>Qwen-Audio-4-ASR</b>，同步在千问 AI 平台开放 API。同一天，Artificial Analysis 的全球语音榜单上出现了一串中国模型名字：<b>TTS 在语音合成、声音复刻两个子榜同时拿到全球第一</b>，排在他后面的是 Mistral 的 Voxtral、Fish Audio 和 ElevenLabs v4。而前一天（12 月 30 日）发布的 Qwen-Image-3.5，以 <span class="key-number">1481</span> 分进了 Image Edit Arena，总榜排在 OpenAI 与微软 MAI 之后的第三。
+
+    <p>榜单好看，但这次发布缺了一样东西：<b>没有开放权重，也没有训练细节。</b>官方文从头到尾只给 API 入口（qianwenai.com 的三个模型页），没有一个 Hugging Face 链接，也没有上一代那样「开源可部署」的说明。Latent Space 当晚的标题写得很直接——「Alibaba ships the #3 Image model (and the #1 TTS model)… but no longer open」，正文补了一句「just not releasing open weights by default」。这是这篇发布里最值得聊的部分，比榜单数字更值得聊。</p>
+
+    <h2>一、背景：语音的三条路线，今年才被拆开</h2>
+
+    <p>Qwen-Audio 这条产品线最早是把「理解声音」和「生成声音」塞进一个模型里做的统一建模。走到 4 代，官方把技术路线拆成了三条：一条做实时交互（Live），一条做合成（TTS），一条做识别（ASR）。拆开的原因不难理解——这三件事的时延预算、上下文长度、以及「要不要会办事」的要求完全不一样。实时对话要的是几百毫秒内接话，语音合成要的是音色与风格可调，识别要的是准确率和上下文。把它们混在一起，任何一项都要打折。</p>
+
+    <p>更有意思的是竞争环境：语音这条赛道今年被几个方向同时挤压——端到端语音模型（Sesame、Moshi 一类）、大厂的全双工助手、以及开源社区里的 GLM/LLaDA 系语音模型（本周蚂蚁 inclusionAI 还在 HuggingFace 放出了 LLaDA3.0-Live 的 GGUF 量化权重）。在这个位置，一个国产语音模型要在「能不能打」这件事上有说服力，光有 demo 不够，需要榜、需要数字、需要在多语言上的硬数据。Qwen-Audio-4 的官方文基本是按这个逻辑写的。</p>
+
+    <h2>二、三款模型，几组能核对的数据</h2>
+
+    <h3>Live：625 毫秒接话，抢话率 0%</h3>
+
+    <p>Qwen-Audio-4-Live 是原生全双工模型，卖点是「边听边说、边聊边办」：一边和你说，一边把多步任务丢给后台异步执行（后台工具调用），前台继续对话，用户随时可以改条件。官方给的数字里最硬的一组来自内部双工语义控制测试：<b>应答延迟 <span class="key-number">625</span> 毫秒，跟读延迟 <span class="key-number">704</span> 毫秒</b>；在 Full-Duplex-Bench（FDB）v1.0 自然接话和 v1.5 全部四项测试中均列第一，其中用户打断后回应率达到 <span class="key-number">94.5%</span>。在 Duplex-MPE 的部分测试样本上，抢话率为 <span class="key-number">0%</span>、静默保持率 <span class="key-number">100%</span>。</p>
+
+    <div class="inline-img">
+      <img src="images/featured-2026-12-31-2.jpg" alt="Qwen 官方架构图：Qwen-Audio-4-Live 实时语音交互架构，语音输入输出同步进行，工具调用由后台异步执行">
+      <div class="caption">Qwen 官方架构图：前台模型边听边说，需要多步推理或多次工具调用的任务交给后台异步执行，结果回来再写入上下文。图片来源：通义实验室官方公众号</div>
+    </div>
+
+    <p>「能办事」的部分也有数字：日常对话场景下任务分发 F1 为 <span class="key-number">92.40%</span>，办公场景 <span class="key-number">88.15%</span>；τ-Voice 2.0 端到端任务完成率 <span class="key-number">84.2%</span>；SpeechFC 函数调用准确率 <span class="key-number">85.06%</span>。官方自己承认偏弱的一处是 DuplexAct-Bench 里的主动介入与附和时机。另外正式引入了一个 Standby 模式：空闲时保持连接、降低推理开销，给桌面端语音、智能座舱、AI 硬件这类长在线场景用。</p>
+
+    <h3>TTS：138 种语言、24 种中文方言，音色和风格解耦</h3>
+
+    <p>Qwen-Audio-4-TTS 支持 <span class="key-number">138</span> 种语言、<span class="key-number">24</span> 种中文方言，新增 7 种中英文口音；架构上把音色与韵律解耦，支持跨参考音频组合（用 A 的风格 + B 的音色）。复刻给了两种模式：韵律美化（按目标语种和语义自动规划语速、停顿、重音）与相似度增强（更像原声，并保留原说话人的语速与语调习惯）。控制侧加了 FineTag 情绪/语气标签和重音标签。</p>
+
+    <div class="inline-img">
+      <img src="images/featured-2026-12-31-3.jpg" alt="Qwen 官方评测表：Qwen-Audio-4-TTS 与 MiniMax-H3、FireRedTTS3、VoxCPM2、MOSS-TTS 2.0 的多项指标对比">
+      <div class="caption">Qwen 官方对比表：Qwen-Audio-4-TTS 与 MiniMax-H3、FireRedTTS3、VoxCPM2、MOSS-TTS 2.0 的对比。表中 Qwen 的 WER 为 3.69%，音色一致性 0.740，韵律流畅度 57.0%。图片来源：通义实验室官方公众号</div>
+    </div>
+
+    <h3>ASR：16 个重点语种平均错误率降到 5.24%</h3>
+
+    <p>ASR 这一侧的提升是可以横向对账的：在 GigaSpeechBench、Common Voice 15、FLEURS 和内部测试集上，16 个重点语种的平均错误率（ER）从上一代 Qwen-Audio-3.1-ASR-Flash 的 <span class="key-number">9.07%</span> 降到 <span class="key-number">5.24%</span>，相对降低 <span class="key-number">42.2%</span>；英语 4.75%→4.51%，阿拉伯语 18.73%→11.12%，马来语 10.54%→5.46%，越南语 7.54%→3.48%。语种覆盖 153+，含泰语、越南语、印尼语、斯瓦希里语、阿姆哈拉语等，中文方言覆盖粤语、上海话。</p>
+
+    <p>两个「原生能力」值得单独说。一是实时分角色识别：转写的同时给出说话人编号和时间戳，同一个人隔几轮再开口仍能对上同一个编号。二是视觉上下文增强：转写时直接吃多帧画面特征，从幻灯片、共享文档、软件界面里找专有名词与缩写。官方给的计算量对比是——以 30 秒会议录屏、10 帧、每帧 400 个视觉词元为例，首次处理且不复用缓存时，链路理论计算量从 <span class="key-number">260.10</span> TFLOPs 降到 <span class="key-number">42.54</span> TFLOPs，约降 <span class="key-number">83.6%</span>（级联方案要先让视觉语言模型读图生成文字，再交给语音模型）。</p>
+
+    <h2>三、真正值得聊的：那个没有给的下载链接</h2>
+
+    <p>过去两年，Qwen 系列被国内开发者当成「开源就当以 Qwen 为基准」的存在：权重上 HuggingFace、模型卡写清训练细节、尺寸从 0.5B 铺到 100B+。这次的 Qwen-Audio-4 三件套与前一天 Qwen-Image-3.5，官方渠道给的都是 API 入口。第三方复盘（Latent Space）的措辞是「not releasing open weights by default」，并明确指出「There's nothing released on training detail」。</p>
+
+    <p>这个转向不需要道德判断，它是算账的结果。一是语音与图像模型的训练成本结构变了：多语言、多口音、方言、多人对话、视觉上下文，这些数据的清洗成本远高于纯文本；二是商业模式上，API 比权重更容易形成收入——语音和图像恰好是最容易被调用成产品的品类（配音、字幕、客服、陪伴、智能座舱）；三是防蒸馏：模型行为一旦开放权重，采样出海几乎不可控，而这次官方在 ASR 里专门写了「原生可控润色」、在 Live 里写了「前后台协同」，这些能力都更容易通过 API 计费。</p>
+
+    <blockquote>「Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4… but no longer open.」<footer>—— Latent Space《AI News》，2026 年 12 月 30 日</footer></blockquote>
+
+    <h2>四、各方反应与对照</h2>
+
+    <p><b>对手的位置变得更清楚了。</b>TTS 榜上排在 Qwen 后面的是 Mistral Voxtral、Fish Audio、ElevenLabs v4——这三家在「自然度 / 情感」这条线上原本是标杆；ASR 侧的对照模型是 Azure LLM Speech、Gemini 3.5 Transcribe Preview、GPT-4o Transcribe、腾讯 ASR、火山 SeedASR，官方称 7 组对比中平均错误率均低于对照模型（每组只计入双方在同一语种同一子集上有成绩的部分，这个筛选口径需要读者自己打折）。Live 侧的对照是 GPT-Live-1.2、SeedDuplex 等全双工模型，官方在七项口语对话评测里拿了四项单模型组第一，话题回溯通过率 96.34%。</p>
+
+    <p><b>开发者社区的情绪是分裂的。</b>一部分人关心 API 价格与并发；另一部分人关心的是「我能不能本地跑」。上周蚂蚁 inclusionAI 把 LLaDA3.0-Live 的 GGUF 量化权重丢到了 HuggingFace，miniCPM-o 5.5 也走了开源路线——在语音这条线上，开源派的供给并没有断，只是换人给了。这一点决定了 Qwen 的闭源选择短期内不会让开发者无处可去，但会改变「以 Qwen 为默认基线」的习惯。</p>
+
+    <p><b>同一周的行业背景更热。</b>谷歌披露 Gemini 4 测试环境被入侵、Anthropic 被曝在 Claude 桌面端加入设备指纹并被集体诉讼、加州 AB 853 明年 1 月 1 日起禁止提供不嵌入水印的免费 AI 生成工具、美国议员提出《TRACE 法案》要求下载开源模型前实名登记。监管在往「追踪来源」的方向走，这对闭源 API 是顺风，对开源权重是逆风——阿里在这个时点「只给 API」并不孤立。</p>
+
+    <h2>五、深度解读</h2>
+
+    <p><b>1. 语音正在从「接口」变成「执行层」。</b>Qwen-Audio-4-Live 里最关键的设计不是延迟，而是「前台 / 后台拆分」：前台负责对话和话轮控制，后台负责多步工具调用，用户在任务执行中还能改条件。这已经不是语音助手了，这是一个语音形态的 Agent 调度器。谁能把这条链路跑通，语音就从「输入法」变成「操作系统的一层」。</p>
+
+    <p><b>2. 「榜第一」和「能用」之间还隔着两件事。</b>官方评测里大量使用内部测试集（内部双工语义控制、内部五项测试、GigaSpeechBench 之外的自建子集），对照同类模型的分数也存在筛选口径。这类数字的价值是标定上限，不是保证线上体验。真正决定口碑的是 API 的并发、价格、以及中文方言与真实会议里的表现。</p>
+
+    <p><b>3. 中国大模型的分岔口已经到了。</b>2026 年这一年的路径很清楚：一边是继续开源抢占生态（迷你尺寸、量化权重、给社区用），一边是把最佳的模型留在 API 里赚钱。Qwen 主动选了后者，代价是失去了「开源旗舰」这一身份带来的人气和默认基线红利——这笔账划算不划算，要看接下来两个季度的 API 调用量。</p>
+
+    <p><b>4. 对开发者的实际建议。</b>如果做多语言配音、跨境客服、会议转写，先按官方给的 API 试管线是划算的（ASR 的视觉上下文增强和分角色识别在这一代是真差异）；如果场景要求离线、私有化或成本可控，就别等了，现在去看 miniCPM-o 5.5、LLaDA3.0-Live 这类还有权重的模型，把抽象层留好——今年最不该做的事就是把产品的底座绑在一个只给 API 的模型上。</p>
+
+    <h2>六、一句话</h2>
+
+    <p>榜单上多了一个全球第一，下载页上少了一个 Hugging Face 链接——这大概就是 2026 年中国大模型公司把「技术领先」换成「商业收入」的那一步。</p>
+
+    <div class="bottom-cta">
+      <a href="daily-2026-12-31.html" class="affiliate-btn">看今日完整快报 →</a>
+    </div>
+    <p class="source-link">原文：<a href="https://mp.weixin.qq.com/s/4ZkaFTSIvdC6BwATQPYWgA" target="_blank" rel="noopener">通义实验室 — Qwen-Audio-4 API上线（12/31，官方数据与配图来源）</a>；<a href="https://qwen.ai/blog?id=qwen-image-3.5" target="_blank" rel="noopener">Qwen 官方博客 — Qwen-Image-3.5（12/30）</a>；<a href="https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/" target="_blank" rel="noopener">Latent Space — Alibaba ships the #3 Image model… but no longer open（12/30，闭源说法来源）</a></p>
+
+  </div>
+</div>
+
+<footer>
+  <div class="container">
+    <p>AI快报站 © 2026</p>
+    <p style="margin-top:2px;"><a href="privacy-policy.html">隐私政策</a></p>
+  </div>
+</footer>
+
+</body>
+</html>

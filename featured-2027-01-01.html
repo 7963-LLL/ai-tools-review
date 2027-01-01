@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>内部基准全胜、公开榜只排第四：Grok 5 用 22 万块 GPU 训了 11 天，beta 期直接半价 | suduai.top</title>
+  <meta name="description" content="12 月 31 日，xAI（SpaceX Super Intelligence）发布 Grok 5 beta：1.8 万亿参数 looped transformer，100 万亿 token，22 万块 NVIDIA GB300 训练 11 天。官方称在 SpaceX 与 Tesla 真实工程基准上超过所有公开模型，Artificial Analysis 智能指数 60 分，排在 Claude Opus 5.6 与 GPT-6.3 Astra 之后。">
+  <link rel="stylesheet" href="css/style.css">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="favicon.png">
+<!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-Z33SFE6V0H"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-Z33SFE6V0H');
+</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8469472392292447" crossorigin="anonymous"></script>
+<style>
+.content-page { max-width: 800px; margin: 0 auto; padding: 2rem 1rem; }
+.key-number { color: #2563eb; font-weight: 700; font-size: 1.1em; }
+blockquote { border-left: 4px solid #2563eb; margin: 1.5rem 0; padding: 0.8rem 1.2rem; background: #f8fafc; border-radius: 0 8px 8px 0; font-style: italic; color: #374151; }
+blockquote footer { margin-top: 0.5rem; font-size: 0.85rem; color: #6b7280; font-style: normal; }
+.featured-hero { margin-bottom: 2rem; }
+.featured-hero img { width: 100%; max-width: 680px; max-height: 620px; object-fit: contain; border-radius: 12px; display: block; margin: 0 auto; background: #fff; }
+.featured-hero .caption { font-size: 0.82rem; color: #9ca3af; margin-top: 0.5rem; text-align: center; }
+.featured-meta { color: #6b7280; font-size: 0.9rem; margin: 1rem 0; display: flex; gap: 1.5rem; flex-wrap: wrap; }
+.article-body h2 { font-size: 1.4rem; margin: 2rem 0 1rem; color: #111827; border-left: 4px solid #2563eb; padding-left: 0.8rem; }
+.article-body h3 { font-size: 1.15rem; margin: 1.5rem 0 0.8rem; color: #1f2937; }
+.article-body p { line-height: 1.8; margin-bottom: 1rem; color: #374151; }
+.article-body ul { margin: 1rem 0; padding-left: 1.5rem; }
+.article-body li { margin-bottom: 0.5rem; line-height: 1.7; color: #374151; }
+.inline-img { margin: 1.5rem 0; text-align: center; }
+.inline-img img { max-width: 100%; border-radius: 10px; box-shadow: 0 2px 12px rgba(0,0,0,0.1); }
+.inline-img .caption { font-size: 0.82rem; color: #9ca3af; margin-top: 0.4rem; }
+.bottom-cta { margin: 3rem 0 1rem; text-align: center; }
+.bottom-cta .affiliate-btn { display: inline-block; padding: 0.8rem 2rem; }
+.source-link { color: #6b7280; font-size: 0.85rem; margin-top: 1rem; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <a href="/" class="logo">AI<span>快报</span></a>
+    <nav>
+      <a href="/">首页</a>
+      <a href="chatgpt-vs-claude.html">ChatGPT vs Claude</a>
+      <a href="best-ai-writing-tools.html">写作</a>
+      <a href="best-ai-image-tools.html">图像</a>
+      <a href="best-ai-coding-tools.html">编程</a>
+      <a href="best-ai-video-tools.html">视频</a>
+      <a href="best-ai-voice-tools.html">语音</a>
+      <a href="daily.html">每日快报</a>
+      <a href="about.html">关于</a>
+    </nav>
+  </div>
+</header>
+
+<div class="content-page">
+  <h1>内部基准全胜、公开榜只排第四：Grok 5 用 22 万块 GPU 训了 11 天，beta 期直接半价</h1>
+  <div class="featured-meta">
+    <span>📅 2027-01-01</span><span>📖 8 分钟</span><span>模型 / 编程</span>
+  </div>
+
+  <div class="featured-hero">
+    <img src="images/featured-2027-01-01-1.jpg" alt="Grok 5 官方发布图：SpaceX Super Intelligence 官网新闻页「Introducing Grok 5 Beta」主视觉，左上角为 X 标志，画面为蓝色点阵上升曲线">
+    <div class="caption">Grok 5 官方发布图，来自 SpaceX Super Intelligence（SpaceXSI）官网新闻页《Introducing Grok 5 Beta》，2026 年 12 月 31 日</div>
+  </div>
+
+  <div class="article-body">
+
+    <p>12 月 31 日，马斯克旗下的 SpaceX Super Intelligence（就是合并了 xAI 之后的那个实体）在官网挂出《Introducing Grok 5 Beta》：一款 <span class="key-number">1.8</span> 万亿参数的 looped transformer，吃下 <span class="key-number">100</span> 万亿 token，用 <span class="key-number">22 万</span> 块 NVIDIA GPU 训练 <span class="key-number">11</span> 天。官方给它的定位不是聊天助手，而是「做编程、工程和知识工作的前沿模型」，并明确说在 SpaceX 与 Tesla 的真实工程基准上，「超过所有公开发布的模型」。但同时，Artificial Analysis 给出的公开智能指数是 <span class="key-number">60</span> 分——比 Grok 4.7 高了 25 分，也确实是历史级跳升，却仍排在 Claude Opus 5.6（65）和 GPT-6.3 Astra（61）之后。内部全胜、公开第四，这个落差是这篇发布最值得聊的部分。</p>
+
+    <h2>一、背景：从「1.7 万亿非循环」换到「1.8 万亿循环」</h2>
+
+    <p>这代模型的路线改得比外界想象的大。按马斯克前后的公开说法，原计划给 Grok 4.8 用的是 <span class="key-number">1.7</span> 万亿参数的非循环（non-looped）方案，最后被放弃，换成原本准备叫 Grok 4.9 的 <span class="key-number">1.8</span> 万亿循环模型；Grok 5 这个名字则被他直接挂到了这条线上。IT 之家的复盘还提到，另有一个 <span class="key-number">3.6</span> 万亿的循环模型在 12 月 24 日才开始训练。命名混乱的背后是路线之争：循环（looped）架构让同一层可以反复走，用深度换宽度，参数没涨多少，有效深度却翻倍——代价是每一个 token 要跑更多层，推理的微秒级开销会被放大。</p>
+
+    <p>所以这次发布里真正有技术含量的不是榜单，而是那张「基础设施自述」：训练栈换成了自研 C++ 栈，并行策略、计算内核、通信内核全部自己做；机器是 NVIDIA GB300 NVL72 机架，他们按每机架 <span class="key-number">72</span> 块 GPU 的拓扑重排算子和 batch；机架额定功率 136 千瓦，Grok 5 训练期机架中位数跑到额定功率的 <span class="key-number">86%</span>，官方说「下一代模型已经在 91%」。数据侧，从原始数据到高质量训练集的管线快了 <span class="key-number">10</span> 倍，代码管线大约 8 小时收工，多数监督微调实验能在 30 分钟内全规模跑完。</p>
+
+    <h2>二、核心内容：数字、价格和时间线</h2>
+
+    <p><b>训练与基座。</b>官方给出的是「1.8T 循环 + 100T token」，基座能力用内部代码库上的 bits per byte 衡量，曲线从 2026 年 4 月的 Grok 4.5（1.5T）一路降到 2027 年 1 月的 Grok 5（1.8T）。这套数字只在公司内部横比，官方自己也写明了「不可跨公司比较，也不包含 RL 带来的能力提升」。</p>
+
+    <p><b>评测。</b>官方表格里 Grok 5 Beta 对 Grok 4.7 的几组关键数字：Artificial Analysis 智能指数 <span class="key-number">60</span> vs 34；Terminal-Bench 4.1 <span class="key-number">67.7%</span> vs 25.3%；SWE-Marathon v1.2 <span class="key-number">85.0%</span>（Grok 4.7 缺席）；FrontierSWE V2 <span class="key-number">71.9%</span> vs 29.5%；TeslaBench <span class="key-number">85.3%</span> vs 68.9%；CodeBench 4.1 <span class="key-number">67.5%</span> vs 48.6%。也就是说相对上一代，编程与工程类项目的提升基本是「翻倍级」。但放进跨公司对照表里，优势就没那么绝对：CodeBench 4.1 上 Grok 5 的 67.5% 以 <span class="key-number">0.2</span> 个百分点之差输给 GPT-6.3 Astra（67.7%），高于 Claude Opus 5.6 的 63.9% 和 Gemini 4 Neon (xhigh) 的 65.4%；Terminal-Bench 4.1 输给 Opus 5.6 的 73.7%（自己 67.7%）；DeepFinance 输给 Opus 5.6 的 77.6%（自己 63.1%）；HLE-Diamond 输给 Opus 5.6 的 75.9%（自己 60.2%）。</p>
+
+    <p><b>价格。</b>标准价 <span class="key-number">$2</span>/百万输入、<span class="key-number">$6</span>/百万输出、<span class="key-number">$0.2</span>/百万缓存 token；beta 期间 API 价格打 5 折、用量上限「大幅提高」；百万级长上下文在 beta 结束后按标准价 3 倍计费。成本效率是官方的第二个卖点：CodeBench 4.1 单任务 Grok 5 报 $4.27，Opus 5.6 报 $15.62；AA Briefcase 上 Grok 5 每任务 $7.93，Fable 5.2 要 $59.95；Databricks OfficeQA Pro V2 上 Grok 5 报 $3.13，Gemini 4 Neon 约 $5。推理侧，自研推理引擎（纯 CUDA + 内联 PTX，不依赖外部内核库）让「每块 GPU 服务的 token 数是 Grok 4.7 的 <span class="key-number">5</span> 倍」。</p>
+
+    <div class="inline-img">
+      <img src="images/featured-2027-01-01-2.jpg" alt="Grok 5 官方演示截图：Grok 5 自己写的高性能终端界面，左侧列出启动到 shell 24.5ms、吞吐 159MiB/s、搜索 20 万行历史 121ms 等基准数字，右侧为吞吐柱状图">
+      <div class="caption">Grok 5 官方演示「Fast terminal」：这款跨 macOS/Windows/Linux 的终端由 Grok 5 自己写出来，界面里展示的就是它的自测数据——打开 shell 24.5 毫秒、搜索 20 万行历史 121 毫秒、吞吐 159MiB/s。图片来源：SpaceXSI 官网《Introducing Grok 5 Beta》</div>
+    </div>
+
+    <p><b>演示。</b>官方放了 11 个 demo，多数是「一次会话写出一个可跑的工程」：用 45,000 栋曼哈顿建筑重建可玩城市（跑了 <span class="key-number">29,000</span> 个 agent、产出 <span class="key-number">450</span> 万行代码）；用 82 秒手机视频重建办公室三维场景（现场渲染 215 万个三角形）；把一张被切成 540 条碎片的 1923 年杂志内页复原（984 处接缝、12 秒）。这类 demo 的说服力不在画质，而在「agent 数量 × 会话长度」这个规模——它对应的是 RL 训练时把 looped 模型拉到数千万次 rollout 的能力。</p>
+
+    <h2>三、各方反应：一个榜单，一份报道</h2>
+
+    <p><b>榜单侧。</b>Artificial Analysis 在同一天给了独立评测：Grok 5 智能指数 60 分，与 Gemini 4 Neon (xhigh) 相当，「仅落后 Anthropic 和 OpenAI 的模型」。这条推文和官方新闻稿基本对得上，也解释了马斯克「超过所有公开模型」那句话的适用边界——只在 SpaceX 与 Tesla 的内部基准上成立，比如 TeslaBench（85.3%，超过 Claude Opus 5.6 的 82.7% 和 Gemini 4 Neon 的 81.0%）和 SpaceX 的 GNC 导航控制评测。</p>
+
+    <p><b>报道侧。</b>《纽约时报》12 月 30 日的报道则完全是另一条线：SpaceX 工程师在过去一年多把 Grok 的答案和 Claude 的答案放在一起比对，有时直接把 Claude 的回答作为训练数据喂给 Grok，违反了 Anthropic 的服务条款；Anthropic 今年 1 月切断访问后，员工改用个人账号和 Blackbox AI 等第三方服务继续，直到 Anthropic 高管投诉、SpaceX 关停项目。IT 之家转述的细节更具体：那个用 Claude 训练 Grok 编程模型的项目原计划收集 <span class="key-number">100</span> 万个示例、约 <span class="key-number">5000</span> 亿 token，最终停在约 <span class="key-number">10</span> 万个示例。</p>
+
+    <blockquote>「训练 Grok 的数据量大约有 130 万亿个 token，Anthropic 那点编程示例扔进去，根本不值一提。」<footer>—— 马斯克回应《纽约时报》报道的长文（据 IT 之家转述，2026 年 12 月 31 日）</footer></blockquote>
+
+    <p>值得注意的是，马斯克的回应里骂了报纸、翻了 2013 年特斯拉那笔旧账、晒了数据量、强调是自己先停的、还宣布和 Anthropic 的纠纷已谈妥——唯独没有正面否认「蒸馏」。原因大概是钱：Anthropic 是 SpaceX 算力业务最大的单一客户，从 2026 年 12 月起每月要向 SpaceX 支付约 <span class="key-number">31</span> 亿美元租金，合同期内最高总支出约 <span class="key-number">1205</span> 亿美元，一直签到 2029 年。一边封账号，一边每月交三十多亿，这层关系决定了这场冲突只能停在「私下抗议 + 悄悄关停」。</p>
+
+    <h2>四、深度解读</h2>
+
+    <p><b>1. looped 架构第一次有了公开榜单背书。</b>循环模型过去只在论文和小规模实验里出现，主要问题是推理成本和非循环 RL 配方不兼容。官方这次说得最重的一句是「naively applying our non-looped recipe 会导致优化变慢」，也就是他们为循环架构重写了整个 RL 栈，并且把循环模型的 rollout 拉到数千万次。如果 60 分这个数字站得住，循环架构就从「省钱技巧」变成了「可上生产的主流路线」——下一轮各家都会试。</p>
+
+    <p><b>2. 「内部基准」正在变成新的话语权。</b>TeslaBench、SpaceX GNC、Tesla Firmware 这些基准，别人无法复现、无法验证，但它是真实工程问题：在多微控制器（CAN、UDS、以太网）的既有代码库里改代码，还要通过实时车辆仿真。这种评测的说服力其实比跑分强，可验证性却比跑分差。行业里接下来大概率会出现两套平行叙事：内测基准上的「第一」和公开榜上的「第四」，同时成立。</p>
+
+    <p><b>3. 蒸馏的账，算的是算力账。</b>SpaceX 之所以有底气去蒸馏，是因为它手上有海量算力却缺数据与专家反馈；Anthropic 之所以只能封号，是因为它自己每月要交 31 亿美元的租子。这就解释了 2026 年下半年一个现象：Anthropic 说自己的防护把内部推理链的提取拦下了 90%~99%，OpenAI 把 reasoning 提取成功率从 54% 压到 0.2%，而中国开发者开始转向 Gemini 4 系列——蒸馏这条路没有消失，只是在被迫转移。</p>
+
+    <p><b>4. beta 期的 5 折是市场动作，不是善意。</b>60 分的智能指数配上 $2/$6 的定价再加 β 期半价，指向的是「在公开榜上还没赢的这段时间里，用价格把 agent 类工作负载切进来」。真正值得观望的是 beta 结束后：价格回到标准价、长上下文按 3 倍计费，那时它和 Opus 5.6、GPT-6.3 Astra 的相对优势还剩多少。</p>
+
+    <h2>五、一句话</h2>
+
+    <p>Grok 5 证明了循环架构和 22 万块 GB300 能让能力曲线陡升，但它真正的排名要看公开榜而不是自家基准——而这轮发布里最难洗掉的，是那句没有出现的否认。</p>
+
+    <div class="bottom-cta">
+      <a href="daily-2027-01-01.html" class="affiliate-btn">看今日完整快报 →</a>
+    </div>
+    <p class="source-link">原文：<a href="https://spacexsi.com/news/grok-5" target="_blank" rel="noopener">SpaceX Super Intelligence — Introducing Grok 5 Beta（12/31，官方数据与配图来源）</a>；<a href="https://www.ithome.com/1/050/634.htm" target="_blank" rel="noopener">IT 之家 — 曝 Grok 偷偷蒸馏 Claude（12/31）</a>；<a href="https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/" target="_blank" rel="noopener">The Decoder — SpaceXSI reportedly trained Grok on Claude's answers（12/30）</a>；<a href="https://x.com/ArtificialAnlys/status/2138740972381184323" target="_blank" rel="noopener">Artificial Analysis 评测（12/31）</a></p>
+
+  </div>
+</div>
+
+<footer>
+  <div class="container">
+    <p>AI快报站 © 2026</p>
+    <p style="margin-top:2px;"><a href="privacy-policy.html">隐私政策</a></p>
+  </div>
+</footer>
+
+</body>
+</html>
